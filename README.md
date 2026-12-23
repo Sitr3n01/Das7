@@ -17,6 +17,8 @@ Em **Preferências → Enviar feedback**, conte o que tentou fazer, o que espera
 
 Os registros básicos ficam no PC por até sete dias. O diagnóstico avançado é opcional, dura 30 minutos e os detalhes vencem em 24 horas. Para gerar uma cópia, use **Preferências → Avançado → Estatísticas e diagnóstico → Revisar relatório**. Confira a prévia, escolha o destino e confirme a gravação. O aplicativo não envia a cópia. Revise-a antes de compartilhar e evite anexar arquivos em público.
 
+**Correção do LEIA-ME incluído no instalador 0.1.16.** Se o Alpha não abrir, o resumo de emergência desta edição fica em `%LOCALAPPDATA%\com.das7.alpha\diagnosticos\ultima-falha.txt`. A pasta `com.das7.desktop` pertence a outra edição. Confira a data do resumo e não publique o arquivo em uma issue.
+
 ## Atualizações e recuperação
 
 O Alpha consulta seu próprio canal no GitHub. Você pode adiar uma atualização. O download exige aceite e a instalação exige verificação da assinatura de atualização. A instalação e o perfil são separados do Das 7 original. Evite manter as duas edições abertas ao mesmo tempo, pois ambas usam a mesma porta local.
