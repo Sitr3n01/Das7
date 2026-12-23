@@ -1,0 +1,11 @@
+{
+  "version": "0.1.16",
+  "notes": "Primeiro Alpha público para Windows 11 x64. Boas-vindas, feedback pelo GitHub, histórico de versões, confirmação antes de gravar relatórios e canal Alpha com atualizações assinadas mediante aceite. Servidor local por padrão. Para testar em grupo, configurem o mesmo coordenador HTTPS.",
+  "pub_date": "2026-12-23T14:26:11.729Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Sitr3n01/Das7/releases/download/v0.1.16-alpha/Das7-0.1.16-Instalador-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb2FpRnB4Y3NFVG9oem41V00wUTgva2pWZHozVG1wN3ozektnbCtQeDhVL3k2RUt1OHB4MjUxYkFoU1kyMzY0MnpEc05pQzlIdnFzWGN3SU1ZSzlpdDlXSEtvOTl4bVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1OTY0CWZpbGU6RGFzNy0wLjEuMTYtSW5zdGFsYWRvci14NjQuZXhlCXZlcnNpb246MC4xLjE2CitRQ3FoQmlabk1jaXQySUxvSSs3U1NoWGd4VC8vclk3OVh4aHE5MG96dVJFUS9UZHBNR0tKZUovTU81OVAreWg1ZkFlMVhRUk0vcEVzbzFXazVsQUFRPT0K"
+    }
+  }
+}
