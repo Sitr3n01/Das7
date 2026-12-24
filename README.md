@@ -1,3 +1,5 @@
+> **O Alpha virou Beta.** O app instalado oferece a atualização sozinho, sem reinstalar. Para baixar do zero, veja a [página do Beta](https://github.com/Sitr3n01/Das7/blob/beta/README.pt-BR.md).
+
 # Das 7 Alpha
 
 Compartilhe uma janela ou tela com áudio e acompanhe várias transmissões na mesma sala. Este é um **Alpha experimental para Windows 11 x64**. Use conteúdo de teste e evite janelas ou conversas confidenciais.

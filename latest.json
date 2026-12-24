@@ -1,11 +1,11 @@
 {
-  "version": "0.1.19",
-  "notes": "Salas online sem configurar servidor: use o mesmo PIN ou um convite. Minhas salas na tela de entrada. Imagem mais estável em movimento e bitrate automático maior. Discord separado do áudio do sistema, para ninguém da chamada ouvir a própria voz. Captura sem o contorno do Windows 11, barra nova e ícone arredondado. Suas salas e preferências são preservadas.",
-  "pub_date": "2026-12-23T17:58:16.148Z",
+  "version": "0.1.21",
+  "notes": "Primeira versão Beta. Transmissão mais estável com o PC no limite, segurança nas salas (PIN mais forte, expulsão que impede a volta, apelidos sósia recusados), avisos mais claros quando o servidor cai e textos da tela inicial corrigidos. Suas salas e preferências são preservadas.",
+  "pub_date": "2026-12-24T00:28:30.658Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Sitr3n01/Das7/releases/download/v0.1.19-alpha/Das7-0.1.19-Instalador-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb2FpRnB4Y3NFVG9uc3ErMHNma1IwTzAxb0tIOC9aa2dVejBXZFVYbFREZCtNK1ZPVlN6dmFzQzFBNlV3cFRVdVBoVUhGNWJGTlN6VmhySE8vRzE4UkNxSCtlL0JVcWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ4Njk2CWZpbGU6RGFzNy0wLjEuMTktSW5zdGFsYWRvci14NjQuZXhlCXZlcnNpb246MC4xLjE5CjZTV3pkRkxTalhxR3l2aW9uZkRTMm9JSncxeG5jaVNsbkdxdzdYU1cxZmllK2tDVkVqcmV6R1MyTndUYUpjQmRvZ2U4Y24rVEVsRmY2MTkvS3lNZUNnPT0K"
+      "url": "https://github.com/Sitr3n01/Das7/releases/download/v0.1.21-alpha/Das7-0.1.21-Instalador-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb2FpRnB4Y3NFVGxyYXQreDdNdnRvTi9jWm9jS01yeHZmc0cvYVA0MmJESGJZNHp0VXV5eFppWnR2SXlhMlVxL09WVGhFdzM1REtJS3JabVpmcm9aSmFVNVBUM1p4NWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyMTAwCWZpbGU6RGFzNy0wLjEuMjEtSW5zdGFsYWRvci14NjQuZXhlCXZlcnNpb246MC4xLjIxCjNtY0t6VC9DemtpVmhrbFJ0cWtPQ0V5YmFxbTlDSFN4K25pdVpwbWZiRFBvNDdYMDFaTUVlVnBuZUt0OFlCemtYam9QWGZQNFowMkE5L25iNkhjL0JBPT0K"
     }
   }
 }
