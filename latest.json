@@ -1,11 +1,12 @@
 {
-  "version": "0.1.21",
-  "notes": "Primeira versão Beta. Transmissão mais estável com o PC no limite, segurança nas salas (PIN mais forte, expulsão que impede a volta, apelidos sósia recusados), avisos mais claros quando o servidor cai e textos da tela inicial corrigidos. Suas salas e preferências são preservadas.",
-  "pub_date": "2026-12-24T00:28:30.566Z",
+  "version": "0.1.22",
+  "notes": "Atualização obrigatória • Das 7 Beta 0.1.22\n\n• 32 sons de piano com volume próprio, prévia e controle por evento, fora do áudio compartilhado.\n• A prévia evita o efeito espelho no monitor compartilhado.\n• As Preferências mostram atualizações adiadas.\n• Corrigimos a janela que reabria após expulsar alguém e trocar o PIN.\n• Novo nome no Windows, Das 7 Beta. Suas salas e preferências são mantidas.\n\nSe adiar, use Buscar atualização na bandeja do Windows antes de entrar em uma sala.",
+  "mandatory": true,
+  "pub_date": "2026-12-24T12:15:16.518Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Sitr3n01/Das7/releases/download/v0.1.21-beta/Das7-0.1.21-Instalador-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb2FpRnB4Y3NFVGxyYXQreDdNdnRvTi9jWm9jS01yeHZmc0cvYVA0MmJESGJZNHp0VXV5eFppWnR2SXlhMlVxL09WVGhFdzM1REtJS3JabVpmcm9aSmFVNVBUM1p4NWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyMTAwCWZpbGU6RGFzNy0wLjEuMjEtSW5zdGFsYWRvci14NjQuZXhlCXZlcnNpb246MC4xLjIxCjNtY0t6VC9DemtpVmhrbFJ0cWtPQ0V5YmFxbTlDSFN4K25pdVpwbWZiRFBvNDdYMDFaTUVlVnBuZUt0OFlCemtYam9QWGZQNFowMkE5L25iNkhjL0JBPT0K"
+      "url": "https://github.com/Sitr3n01/Das7/releases/download/v0.1.22-beta/Das7-0.1.22-Instalador-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb2FpRnB4Y3NFVHNEanc4TTNiVHFlM1BQVnBzTDMvbGNIL0pMcEtNQ3lTa0FRa0pNa1pkeEo4VHlZU3Y1WEEwQnNkMXhENWMxa25nNTJ5SmU4aDdiL09sWDBCVXhuemdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0Mzg1CWZpbGU6RGFzNy0wLjEuMjItSW5zdGFsYWRvci14NjQuZXhlCXZlcnNpb246MC4xLjIyCkVnVzFYd0JscmFCWEVIYUJJRXZHb01sUGJ2QWh0ajdHRGp3SEJ5MzdHditRSjNtcHYzSzZVanBZL0NYWEVYSk8vbDF1L0JMLzFVMVFQb0FBZzRHMENnPT0K"
     }
   }
 }

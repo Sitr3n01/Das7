@@ -15,7 +15,9 @@
   <sub>Três transmissões ao mesmo tempo no mosaico, vistas pela quarta pessoa da sala. Fontes de teste e nicks inventados.</sub>
 </p>
 
-[**Baixar o instalador do beta 0.1.21**](https://github.com/Sitr3n01/Das7/releases/download/v0.1.21-beta/Das7-0.1.21-Instalador-x64.exe) · [Notas da versão](https://github.com/Sitr3n01/Das7/releases) · [Enviar feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
+[**Baixar o instalador do beta 0.1.22**](https://github.com/Sitr3n01/Das7/releases/download/v0.1.22-beta/Das7-0.1.22-Instalador-x64.exe) · [Notas da versão](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.22-beta) · [Enviar feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
+
+**Atualização obrigatória para entrar nas salas.** A Beta 0.1.22 inclui 32 sons de piano configuráveis, proteção contra o efeito espelho na prévia e correções na troca do PIN e nos avisos de atualização.
 
 ## O problema
 
@@ -38,7 +40,8 @@ O Das 7 é feito para um grupo de amigos que quer ver a tela um do outro ao mesm
 | **Áudio** | O som da própria fonte ou o sistema inteiro, exceto o Das 7, com **Separar o Discord** para quem está na sua chamada não se ouvir |
 | **Qualidade** | Bitrate automático que busca 20 Mbps ou mais e recua quando a conexão não aguenta. Na primeira vez, o app conhece o PC e sugere o melhor codec para a sua placa de vídeo |
 | **Administração** | Quem cria a sala pode trocar o PIN, expulsar alguém (e trocar o PIN para a pessoa não voltar) e recuperar a administração com um código de uso único |
-| **Atualizações** | O app consulta este repositório em segundo plano. Só baixa depois que você aceita, confere a assinatura e espera você sair da sala para instalar |
+| **Sons de feedback** | Em Preferências, ouça as 32 prévias, ligue ou desligue cada aviso e ajuste o volume dos efeitos. O Das 7 não envia esses sons para a sala. |
+| **Atualizações** | O app instalado mostra as novidades antes do download. Depois do seu aceite, confere a assinatura e espera você sair da sala para instalar. Em Preferências, você pode rever as atualizações opcionais adiadas |
 
 ## Telas
 
@@ -60,7 +63,7 @@ O Das 7 é feito para um grupo de amigos que quer ver a tela um do outro ao mesm
 
 ## Resultados em resumo
 
-Medidos no PC de desenvolvimento (Ryzen 7 7700X, Radeon RX 9070 XT) e nas suítes automáticas desta versão.
+Desempenho medido no PC de desenvolvimento (Ryzen 7 7700X, Radeon RX 9070 XT) na avaliação anterior. Os resultados dos testes estão separados por versão.
 
 | Medida | Resultado |
 |---|---|
@@ -69,6 +72,7 @@ Medidos no PC de desenvolvimento (Ryzen 7 7700X, Radeon RX 9070 XT) e nas suíte
 | Recepção | Um PC recebe **2, 4, 9 e 14** transmissões ao mesmo tempo na suíte de WebRTC |
 | Alguém expulso da sala | O vídeo para de chegar em menos de **2 s**, medido no tráfego da rede, mesmo com um app adulterado que nunca fecha as conexões. Os outros continuam assistindo |
 | Servidor fora do ar | As transmissões continuam por 2 minutos; depois o envio pausa até o servidor confirmar quem está na sala |
+| Testes da 0.1.22 | Mídia, salas e WebRTC 73/73, interface, privacidade e segurança 29/29, atualizações 10/10. O teste local de áudio no Windows não detectou o aviso de nova transmissão nas quatro formas de captura |
 | Suítes de teste da 0.1.21 | Servidor 8/8 no Windows e no Linux, desktop 20/20, mídia 60/60, salas e WebRTC 10/10, interface, privacidade e segurança 24/24 |
 
 ## Como funciona
@@ -87,6 +91,7 @@ O servidor confere o PIN ou o convite, guarda a lista de quem está em cada sala
 | O quê | Para onde vai |
 |---|---|
 | Seu nick e a sala em que você entra | O servidor do Das 7 |
+| Versão do app ao criar uma sala ou entrar | O servidor oficial do Das 7 verifica a compatibilidade |
 | Sua tela e seu som | Só para quem está na sala, direto do seu PC |
 | Seu endereço IP | As outras pessoas da sala podem vê-lo, porque a conexão é direta. O app avisa antes de você entrar |
 | Registros e diagnóstico | Ficam no seu PC. Os registros básicos vencem em 7 dias. O diagnóstico avançado é opcional, dura 30 minutos e os detalhes vencem em 24 horas. Nada é enviado automaticamente |
@@ -105,7 +110,7 @@ O app só captura o que você escolhe e confirma. Ninguém da sala consegue inic
 2. O Windows pode avisar que o editor é desconhecido: o instalador ainda não tem certificado Authenticode. Se não puder confirmar de onde veio o arquivo, pare.
 3. Abra o Das 7, escolha um nick e clique em **Criar sala nova**. Guarde o código de recuperação em privado. Mande o PIN ou um convite para os amigos.
 
-**Já usa o Alpha?** Não precisa reinstalar. O próprio Alpha oferece a atualização e, depois dela, o Das 7 segue o canal beta, com suas salas e preferências. No Windows, o programa continua aparecendo como **Das 7 Alpha**.
+**Já instalou a 0.1.21?** Saia da sala. Clique com o botão direito no ícone do Das 7 na bandeja do Windows e escolha **Buscar atualização → Atualizar e reiniciar**. Se o aviso não aparecer, feche o app e use o instalador da nova Beta na mesma conta do Windows, sem desinstalar a versão anterior.
 
 ## Limites conhecidos
 
@@ -125,6 +130,5 @@ Este repositório guarda as versões públicas, os canais de atualização e o f
 | Branch | Conteúdo |
 |---|---|
 | `beta` | Esta página e o manifesto de atualização do beta |
-| `alpha` | O canal Alpha, mantido para o Alpha passar sozinho para o beta |
 
 A arte da tela inicial é material de divulgação de *Honkai: Star Rail*, © miHoYo. O Das 7 é um projeto de fã, gratuito e sem vínculo com a miHoYo ou a HoYoverse.

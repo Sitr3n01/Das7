@@ -15,7 +15,9 @@
   <sub>Three streams at once in the mosaic, seen by the fourth person in the room. Test sources and made-up nicks; the app is in Portuguese.</sub>
 </p>
 
-[**Download the 0.1.21 beta installer**](https://github.com/Sitr3n01/Das7/releases/download/v0.1.21-beta/Das7-0.1.21-Instalador-x64.exe) · [Release notes](https://github.com/Sitr3n01/Das7/releases) · [Send feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
+[**Download the 0.1.22 beta installer**](https://github.com/Sitr3n01/Das7/releases/download/v0.1.22-beta/Das7-0.1.22-Instalador-x64.exe) · [Release notes](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.22-beta) · [Send feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
+
+**Update required to join rooms.** Beta 0.1.22 adds 32 configurable piano cues, keeps the local preview from mirroring the shared display and fixes PIN changes and update reminders.
 
 ## The problem
 
@@ -38,7 +40,8 @@ Das 7 is built for a group of friends who want to see each other's screens at th
 | **Audio** | The source's own sound or the whole system except Das 7, with **Separar o Discord** so the people in your call do not hear themselves |
 | **Quality** | Automatic bitrate that looks for 20 Mbps or more and backs off when the connection cannot take it. A first-run check suggests the best codec for your graphics card |
 | **Room admin** | The person who creates the room can change the PIN, remove someone (and change the PIN so they cannot come back), and recover admin rights with a one-time recovery code |
-| **Updates** | The app checks this repository in the background. It downloads an update only after you accept it, verifies the signature, and waits until you leave the room to install |
+| **Sound cues** | In Preferences, preview the 32 sounds, turn each cue on or off and adjust the volume separately. Das 7 excludes these sounds from the shared audio. |
+| **Updates** | The installed app shows release notes before downloading. After you accept, it verifies the signature and waits until you leave the room to install. You can review postponed optional updates in Preferences |
 
 ## Screenshots
 
@@ -60,7 +63,7 @@ Das 7 is built for a group of friends who want to see each other's screens at th
 
 ## Results at a glance
 
-Measured on the development PC (Ryzen 7 7700X, Radeon RX 9070 XT) and in the automated suites of this version.
+Performance figures come from the previous evaluation on the development PC (Ryzen 7 7700X, Radeon RX 9070 XT). Test results are listed by version.
 
 | Measure | Result |
 |---|---|
@@ -69,6 +72,7 @@ Measured on the development PC (Ryzen 7 7700X, Radeon RX 9070 XT) and in the aut
 | Receiving | One PC receives **2, 4, 9 and 14** streams at once in the WebRTC suite |
 | Someone removed from the room | Their video stops in under **2 s**, measured on the network traffic, even with a modified client that never closes its connections. The others keep watching |
 | Server down | Streams keep going for 2 minutes, then sending pauses until the server confirms who is in the room |
+| 0.1.22 tests | Media, rooms and WebRTC 73/73, interface, privacy and security 29/29, updates 10/10. A local Windows test found no detectable stream-start cue in the audio received across four capture modes |
 | Test suites of 0.1.21 | Server 8/8 on Windows and Linux, desktop 20/20, media 60/60, rooms and WebRTC 10/10, interface, privacy and security 24/24 |
 
 ## How it works
@@ -87,6 +91,7 @@ The server checks the PIN or the invite, keeps the list of who is in each room a
 | What | Where it goes |
 |---|---|
 | Your nick and the room you enter | The Das 7 server |
+| App version when creating or joining a room | The official Das 7 server checks compatibility |
 | Your screen and your audio | Only to the people in the room, straight from your PC |
 | Your IP address | The other people in the room can see it, because the connection is direct. The app tells you before you join |
 | Logs and diagnostics | Stay on your PC. Basic logs expire in 7 days. Advanced diagnostics are opt-in, last 30 minutes, and their details expire in 24 hours. Nothing is sent automatically |
@@ -105,7 +110,7 @@ The app only captures what you pick and confirm. Nobody in the room can start a 
 2. Windows may warn about an unknown publisher: the installer does not have an Authenticode certificate yet. If you cannot confirm where the file came from, stop.
 3. Open Das 7, pick a nick and click **Criar sala nova**. Keep the recovery code private. Send the PIN or an invite to your friends.
 
-**Already on the Alpha?** You do not need to reinstall. The Alpha offers the update by itself, and after it Das 7 follows the beta channel, with your rooms and preferences kept. In Windows the program is still listed as **Das 7 Alpha**.
+**Already using 0.1.21?** Leave the room. Right-click the Das 7 icon in the Windows system tray and choose **Buscar atualização → Atualizar e reiniciar**. If the prompt does not appear, close the app and install the new Beta using the same Windows account. Install over your existing copy to keep your rooms and preferences.
 
 ## Known limits
 
@@ -125,6 +130,5 @@ This repository holds the public builds, the update channels and the feedback fo
 | Branch | Content |
 |---|---|
 | `beta` | This page and the beta update manifest |
-| `alpha` | The Alpha channel, kept so the Alpha can move to the beta by itself |
 
 The home screen art is promotional material from *Honkai: Star Rail*, © miHoYo. Das 7 is a free fan project with no affiliation with miHoYo or HoYoverse.
