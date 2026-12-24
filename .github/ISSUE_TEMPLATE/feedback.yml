@@ -1,0 +1,54 @@
+name: Feedback do Das 7 Beta
+description: Conte o que aconteceu durante seu teste ou sugira uma melhoria.
+title: "[Beta] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este relato será público.** Não cole PIN, convite, endereço IP, código de recuperação, dados pessoais ou registros brutos. O aplicativo não anexa arquivos automaticamente.
+  - type: dropdown
+    id: area
+    attributes:
+      label: O que você estava testando?
+      options:
+        - Instalação ou atualização
+        - Salas e convites
+        - Imagem ou compartilhamento
+        - Áudio
+        - Desempenho
+        - Interface
+        - Sugestão ou outro assunto
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versão
+      description: Aparece no canto da tela inicial e em Preferências.
+      placeholder: "Beta 0.1.21"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: PC e rede (opcional)
+      description: Placa de vídeo, processador e o tipo de conexão, se quiser. Sem IPs nem nomes de rede.
+      placeholder: "Ex.: RTX 3060, Ryzen 5 5600, Wi-Fi"
+  - type: textarea
+    id: experience
+    attributes:
+      label: Como foi o teste?
+      description: O que você tentou, o que esperava e o que aconteceu? Se conseguir repetir, descreva os passos.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que melhoraria a experiência?
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacidade
+      options:
+        - label: Revisei o texto e removi informações privadas e credenciais.
+          required: true
