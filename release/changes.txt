@@ -1,0 +1,9 @@
+Atualização obrigatória • Das 7 Beta 0.1.22
+
+• 32 sons de piano com volume próprio, prévia e controle por evento, fora do áudio compartilhado.
+• A prévia evita o efeito espelho no monitor compartilhado.
+• As Preferências mostram atualizações adiadas.
+• Corrigimos a janela que reabria após expulsar alguém e trocar o PIN.
+• Novo nome no Windows, Das 7 Beta. Suas salas e preferências são mantidas.
+
+Se adiar, use Buscar atualização na bandeja do Windows antes de entrar em uma sala.

@@ -1,0 +1,51 @@
+name: Atualizar Das 7 Beta 0.1.22
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-beta-0.1.22.yml'
+      - 'release/**'
+permissions: {}
+concurrency:
+  group: distribute-beta-0-1-22
+  cancel-in-progress: false
+jobs:
+  check:
+    name: Conferir canal e assinatura da Beta
+    if: github.repository_id == '1508130541' && github.actor == 'Sitr3n01' && github.triggering_actor == 'Sitr3n01' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      ready: ${{ steps.preflight.outputs.ready }}
+    steps:
+      - name: Ler apenas os arquivos de distribuição no commit recebido
+        run: |
+          set -eu
+          git init -q
+          git fetch -q --depth=1 https://github.com/Sitr3n01/Das7.git "$GITHUB_SHA"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD -- release
+      - name: Conferir a versão pública e procurar a assinatura da 0.1.22
+        id: preflight
+        run: node release/preflight.mjs check
+  publish:
+    name: Publicar Beta 0.1.22 e verificar a atualização
+    needs: check
+    if: needs.check.outputs.ready == 'true' && github.actor == 'Sitr3n01' && github.triggering_actor == 'Sitr3n01'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - name: Recuperar o mesmo commit aprovado
+        run: |
+          set -eu
+          git init -q
+          git fetch -q --depth=1 https://github.com/Sitr3n01/Das7.git "$GITHUB_SHA"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD -- release
+      - name: Validar o rascunho, publicar, conferir os downloads e atualizar o canal
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node release/publish.mjs publish
