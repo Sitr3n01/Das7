@@ -1,13 +1,13 @@
-name: Atualizar Das 7 Beta 0.1.22
+name: Atualizar Das 7 Beta 0.1.23
 on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/update-beta-0.1.22.yml'
+      - '.github/workflows/update-beta-0.1.23.yml'
       - 'release/**'
 permissions: {}
 concurrency:
-  group: distribute-beta-0-1-22
+  group: distribute-beta-0-1-23
   cancel-in-progress: false
 jobs:
   check:
@@ -25,11 +25,11 @@ jobs:
           git fetch -q --depth=1 https://github.com/Sitr3n01/Das7.git "$GITHUB_SHA"
           test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
           git checkout -q FETCH_HEAD -- release
-      - name: Conferir a versão pública e procurar a assinatura da 0.1.22
+      - name: Conferir a versão pública e procurar a assinatura da 0.1.23
         id: preflight
         run: node release/preflight.mjs check
   publish:
-    name: Publicar Beta 0.1.22 e verificar a atualização
+    name: Publicar Beta 0.1.23 e verificar a atualização
     needs: check
     if: needs.check.outputs.ready == 'true' && github.actor == 'Sitr3n01' && github.triggering_actor == 'Sitr3n01'
     environment: production

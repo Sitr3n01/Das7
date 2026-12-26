@@ -5,7 +5,7 @@ import {signature,checkPrior,pages,notes,previousText,download} from './prefligh
 
 const api='https://api.github.com/repos/'+repo+'/'
 const upload='https://uploads.github.com/repos/'+repo+'/releases/'+releaseId+'/assets?name='
-const previousTitle='Versão antiga 0.1.21 · Baixe o Das 7 Beta 0.1.22 no link abaixo'
+const previousTitle='Versão antiga 0.1.22 · Baixe o Das 7 Beta 0.1.23 no link abaixo'
 const raw='https://raw.githubusercontent.com/'+repo+'/'
 const account='Sitr3n01'
 const ident={name:account,email:'211747357+Sitr3n01@users.noreply.github.com'}
@@ -32,9 +32,9 @@ const branch=async ref=>(await request('git/ref/heads/'+ref)).object.sha
 const previous=()=>request('releases/'+previousId)
 const release=()=>request('releases/'+releaseId)
 function checkOld(old) {
-  assert.equal(old.tag_name,'v0.1.21-beta')
+  assert.equal(old.tag_name,'v0.1.22-beta')
   assert.ok(old.immutable && !old.draft)
-  const original=old.name==='Das 7 Beta 0.1.21 · Windows x64' && textDigest(old.body)===oldDigest
+  const original=old.name==='Das 7 Beta 0.1.22 · Atualização obrigatória · Windows x64' && textDigest(old.body)===oldDigest
   const updated=old.name===previousTitle && normalized(old.body)===previousText
   assert.ok(original||updated,'A página antiga mudou durante a preparação')
   return updated
@@ -43,7 +43,7 @@ async function attachments(r) {
   verifyDraft(r)
   const assets={}
   for(const item of r.assets){
-    assert.ok(Number.isSafeInteger(item.id) && item.size>0 && item.size<=7462306)
+    assert.ok(Number.isSafeInteger(item.id) && item.size>0 && item.size<=9952170)
     const bytes=await request('releases/assets/'+item.id,'GET',null,'asset')
     assert.equal('sha256:'+sha(bytes),item.digest)
     assets[item.name]=bytes
@@ -71,7 +71,7 @@ async function promoteFeed(manifest){
     const tree=await request('git/trees','POST',{base_tree:(await request('git/commits/'+base)).tree.sha,
       tree:Object.entries(desired).map(([path,content])=>({path,mode:'100644',type:'blob',content}))})
     const commit=await request('git/commits','POST',{parents:[base],tree:tree.sha,author:ident,committer:ident,
-      message:'Disponibilizar o Das 7 Beta 0.1.22 e o resumo da atualização obrigatória'})
+      message:'Disponibilizar o Das 7 Beta 0.1.23 e o resumo da atualização obrigatória'})
     assert.equal(await branch('beta'),base)
     await request('git/refs/heads/beta','PATCH',{sha:commit.sha,force:false})
   }

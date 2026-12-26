@@ -1,9 +1,9 @@
-# [Baixar a nova versão obrigatória do Das 7 Beta](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.22-beta)
+# [Atualize para o Das 7 Beta 0.1.23 para Windows](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.23-beta)
 
-**Ignore os arquivos da 0.1.21 no fim desta página.** A versão necessária para entrar nas salas é a **Beta 0.1.22**. [Abra a página atual para baixar o instalador e ler as novidades.](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.22-beta)
+**Esta página é da versão antiga 0.1.22.** Os anexos abaixo pertencem a ela. Para instalar a atualização obrigatória, [abra a página da Beta 0.1.23](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.23-beta).
 
-Se você já instalou a 0.1.21, saia da sala, clique com o botão direito no ícone do Das 7 na bandeja do Windows e escolha **Buscar atualização → Atualizar e reiniciar**. Você também pode fechar o Das 7 e instalar a nova versão por cima da atual, com a mesma conta do Windows.
+Se você já instalou a 0.1.22, termine a sessão atual e saia da sala. Escolha **Atualizar e reiniciar** no aviso. Para conferir manualmente, abra **Preferências → Buscar atualização**. Se a oferta já apareceu, escolha **Ver atualização**. Também é possível fechar o app e instalar a nova versão por cima da anterior, com a mesma conta do Windows.
 
-A nova Beta traz 32 sons configuráveis, proteção contra o efeito espelho na prévia e uma seção de atualizações nas Preferências. A atualização mantém suas salas e preferências.
+A Beta 0.1.23 separa a entrada e a criação de salas, melhora o uso de memória ao sair da sala e permite reconectar uma transmissão individual. A barra do Cinema se oculta sem alterar o tamanho do vídeo. Depois de atualizar, veja a lista completa em **Preferências → Ver novidades**.
 
-[**Ir para a Beta 0.1.22 e baixar o instalador atualizado**](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.22-beta)
+[**Baixar o instalador da Beta 0.1.23 e consultar as notas da versão**](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.23-beta)

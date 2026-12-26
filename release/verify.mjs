@@ -3,32 +3,32 @@ import assert from 'node:assert/strict'
 import {createHash,createPublicKey,verify} from 'node:crypto'
 
 export const repo = 'Sitr3n01/Das7'
-export const version = '0.1.22'
-export const base = 'c2d7c027f261d10e380bed9b19cfd62cb9406b87'
-export const releaseId = 495696421
-export const previousId = 495427988
+export const version = '0.1.23'
+export const base = '1414451b1d9f0ade4e0fc6f0545dccdcb2d5719f'
+export const releaseId = 498809505
+export const previousId = 495696421
 export const sha = bytes => createHash('sha256').update(bytes).digest('hex')
 export const name = v => 'Das7-'+v+'-Instalador-x64.exe'
 export const url = v => 'https://github.com/'+repo+'/releases/download/v'+v+'-beta/'+name(v)
-export const expected = '36af9c76ec73011efef5b5795a85e1455c7f48316957c5c1c607df4f9a06d27d'
-export const prior = '8e6b86628fb00d807424172e11c2857132463621e9d6ccae901cf0249dbdf2b6'
+export const expected = '55e33af2d49b3beae4f1ded7c6a733ebd043dd6da6303a7cb0f70474830ef92e'
+export const prior = '36af9c76ec73011efef5b5795a85e1455c7f48316957c5c1c607df4f9a06d27d'
 export const normalized = s => s.replaceAll('\r','').trim()
 export const textDigest = s => sha(normalized(s))
-export const notesDigest = '95c24038705f2d8b331c4f656ccff676ea17830561acc8290215c053cb54c61b'
-export const bodyDigest = '59169c1a9b0283e2a33a3c2d830aada42c908db7b9c948617d0179b9c97b7add'
-export const oldDigest = '8840da347d9c0e6d382a53d934ac556e68c0ec77385e9a171d1d8aa056ab9452'
+export const notesDigest = 'e66a615784322352c901732051a2f4e2bd753daaf8c84641cbf630aeda6da712'
+export const bodyDigest = 'b8e6d043600f47d9be18dda1339daba7916ca5b691702af0d7b71da856d9523e'
+export const oldDigest = '59169c1a9b0283e2a33a3c2d830aada42c908db7b9c948617d0179b9c97b7add'
 export const files = [name(version),name(version)+'.sig','latest.json','SHA256SUMS.txt']
 const publicPacket = Buffer.from('RWRoaiFpxcsETpRXGmLv75nTBt1FhOXGBu7nc/96gTQj1ESj1cXlRCgQ','base64')
 const publicKey = createPublicKey({format:'jwk',key:{kty:'OKP',crv:'Ed25519',x:publicPacket.subarray(10).toString('base64url')}})
 
 export function verifySignature(file, v, signature) {
   assert.equal(sha(file),v===version?expected:prior,'O instalador diverge da versão aprovada')
-  assert.ok(v===version||v==='0.1.21')
+  assert.ok(v===version||v==='0.1.22')
   verifyDigest(createHash('blake2b512').update(file).digest(),v,signature)
 }
 
 export function verifyCandidate(signature) {
-  const testedDigest=Buffer.from('08d0447a22b62fac86b1d4ed194f8382a23ef9e170c62003621a7c926b6f523ade9719ee0e02bf5d2485939612d45246b33ad501df8806f1efcf55f0fcd45f97','hex')
+  const testedDigest=Buffer.from('5d1f1ea962ad0f4695f8062319c75ed536ec8f3317ade48c084a4ac0e4e9a9bf8c081a63f71ad9af5af4613f6be7b95102bf2f78866ab3e4f0fc799cf135a9aa','hex')
   verifyDigest(testedDigest,version,signature)
 }
 
@@ -52,7 +52,7 @@ function verifyDigest(digest,v,signature) {
 export function verifyDraft(draft) {
   assert.equal(draft.id,releaseId)
   assert.equal(draft.tag_name,'v'+version+'-beta')
-  assert.equal(draft.name,'Das 7 Beta 0.1.22 · Atualização obrigatória · Windows x64')
+  assert.equal(draft.name,'Das 7 Beta 0.1.23 · Atualização obrigatória · Windows x64')
   assert.equal(draft.target_commitish,base)
   assert.equal(draft.prerelease,true)
   assert.equal(textDigest(draft.body),bodyDigest)
