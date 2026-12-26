@@ -15,9 +15,13 @@
   <sub>Three streams seen by a fourth participant. The demo uses test sources and fictional names. The app is in Portuguese.</sub>
 </p>
 
-[**Download the 0.1.23 beta installer**](https://github.com/Sitr3n01/Das7/releases/download/v0.1.23-beta/Das7-0.1.23-Instalador-x64.exe) · [Release notes](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.23-beta) · [Send feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
+[**Windows · Download Beta 0.1.23**](https://github.com/Sitr3n01/Das7/releases/download/v0.1.23-beta/Das7-0.1.23-Instalador-x64.exe) · [Release notes](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.23-beta) · [Send feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
 
-**Required update for the installed app.** Beta 0.1.23 separates joining by invitation, creating a new room and returning to recent rooms. You can finish your current session and update before joining the next room. [Learn how to update](#install-and-update).
+[**Android · Download APK 0.2.0-rc.1**](https://github.com/Sitr3n01/Das7/releases/download/android-v0.2.0-rc.1/Das7-Beta-Android-0.2.0-rc.1.apk) · [Instructions and limitations (Portuguese)](https://github.com/Sitr3n01/Das7/releases/tag/android-v0.2.0-rc.1) · [Send feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
+
+The Android beta runs on Android 10 or later (ARM64 and x86_64) without a USB cable. To pair, scan the QR code in the desktop beta and compare the six digits on both devices. Install future APK updates manually. We recommend **Direta (P2P)** while PC-assisted streaming is experimental.
+
+**Required update for the installed Windows app.** Beta 0.1.23 separates joining by invitation, creating a new room and returning to recent rooms. You can finish your current session and update before joining the next room. [Learn how to update](#install-and-update).
 
 ## What’s new in Beta 0.1.23
 
@@ -103,7 +107,7 @@ The app only captures what you pick and confirm. Nobody in the room can start a 
 
 ## Requirements
 
-- Windows 11 x64 with the WebView2 runtime (already present on most PCs).
+- On PC, Windows 11 x64 with the WebView2 runtime (already present on most PCs). On mobile, Android 10 or later on ARM64 or x86_64.
 - A network that allows direct connections between PCs. See [known limits](#known-limits).
 
 ## Install and update
@@ -120,8 +124,8 @@ The app only captures what you pick and confirm. Nobody in the room can start a 
 
 - **Restricted networks.** When the network blocks direct connections, participants may appear in a room without receiving video. We recommend **Direta (P2P)**.
 - **Experimental server.** If the server goes offline, the app warns you and tries to reconnect. Streams can continue for up to two minutes.
-- **Phone pairing.** QR pairing requires a test app and a compatible server. Check that the six digits match on both devices before confirming. The **Assistida pelo PC** option for forwarding video from Android is experimental and may be unstable.
-- **Availability.** This public release only includes the Windows 11 x64 app. Its interface is in Portuguese.
+- **Phone pairing.** QR pairing requires the Android beta and a compatible server. Check that the six digits match on both devices before confirming. The **Assistida pelo PC** option for forwarding video from Android is experimental and may be unstable.
+- **Availability.** Both apps have a Portuguese interface. The Android beta is experimental and updates manually via APK.
 
 ## Feedback
 

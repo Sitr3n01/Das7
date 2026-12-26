@@ -5,13 +5,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Este relato será público.** Não cole PIN, convite, endereço IP, código de recuperação, dados pessoais ou registros brutos. O aplicativo não anexa arquivos automaticamente.
+        **Este relato será público.** Não cole PIN, convite, QR Code, código de confirmação, endereço IP, código de recuperação, dados pessoais ou registros brutos. O aplicativo não anexa arquivos automaticamente.
   - type: dropdown
     id: area
     attributes:
       label: O que você estava testando?
       options:
         - Instalação ou atualização
+        - Android e vínculo por QR
         - Salas e convites
         - Imagem ou compartilhamento
         - Áudio
@@ -24,15 +25,15 @@ body:
     id: version
     attributes:
       label: Versão
-      description: Aparece no canto da tela inicial e em Preferências.
-      placeholder: "Beta 0.1.21"
+      description: Informe a plataforma e a versão. No Android, consulte Créditos e licenças. No Windows, abra Preferências.
+      placeholder: "Android 0.2.0-rc.1 ou Windows 0.1.23"
     validations:
       required: true
   - type: input
     id: setup
     attributes:
-      label: PC e rede (opcional)
-      description: Placa de vídeo, processador e o tipo de conexão, se quiser. Sem IPs nem nomes de rede.
+      label: Aparelho e rede (opcional)
+      description: Modelo do celular e versão do Android ou configuração do PC, tipo de rede e modo de transmissão. Não inclua IPs ou nomes de rede.
       placeholder: "Ex.: RTX 3060, Ryzen 5 5600, Wi-Fi"
   - type: textarea
     id: experience
