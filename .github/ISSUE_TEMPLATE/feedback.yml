@@ -26,7 +26,7 @@ body:
     attributes:
       label: Versão
       description: Informe a plataforma e a versão. No Android, consulte Créditos e licenças. No Windows, abra Preferências.
-      placeholder: "Android 0.2.0-rc.1 ou Windows 0.1.23"
+      placeholder: "Android 0.2.0-rc.2 ou Windows 0.1.23"
     validations:
       required: true
   - type: input

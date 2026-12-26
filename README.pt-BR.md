@@ -17,9 +17,9 @@
 
 [**Windows · Baixar a Beta 0.1.23**](https://github.com/Sitr3n01/Das7/releases/download/v0.1.23-beta/Das7-0.1.23-Instalador-x64.exe) · [Notas da versão](https://github.com/Sitr3n01/Das7/releases/tag/v0.1.23-beta) · [Enviar feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
 
-[**Android · Baixar o APK 0.2.0-rc.1**](https://github.com/Sitr3n01/Das7/releases/download/android-v0.2.0-rc.1/Das7-Beta-Android-0.2.0-rc.1.apk) · [Instruções e limitações](https://github.com/Sitr3n01/Das7/releases/tag/android-v0.2.0-rc.1) · [Enviar feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
+[**Android · Baixar o APK 0.2.0-rc.2**](https://github.com/Sitr3n01/Das7/releases/download/android-v0.2.0-rc.2/Das7-Beta-Android-0.2.0-rc.2.apk) · [Instruções e limitações](https://github.com/Sitr3n01/Das7/releases/tag/android-v0.2.0-rc.2) · [Enviar feedback](https://github.com/Sitr3n01/Das7/issues/new?template=feedback.yml)
 
-A Beta para Android 10 ou superior (ARM64 e x86_64) funciona sem USB. Para vincular, use o QR do Das 7 Beta no PC e confira os seis dígitos nos dois aparelhos. Instale as próximas versões manualmente. O modo **Assistida pelo PC** está em testes. Recomendamos **Direta (P2P)**.
+A Beta para Android 10 ou superior (ARM64 e x86_64) funciona sem USB. Para vincular, use o QR do Das 7 Beta no PC e confira os seis dígitos nos dois aparelhos. Se você usa a rc.1, instale este APK por cima dela uma vez. A partir da rc.2, o app busca atualizações, pode baixá-las no Wi-Fi sem franquia e deixa você escolher quando instalar. O modo **Assistida pelo PC** está em testes. Recomendamos **Direta (P2P)**.
 
 **Atualização obrigatória para o app instalado no Windows.** Na Beta 0.1.23, a tela inicial separa **Entrar com convite**, **Criar uma sala** e **Salas recentes**. Você pode terminar a sessão atual e atualizar antes de entrar na próxima sala. [Veja como atualizar](#instalar-e-atualizar).
 
@@ -125,7 +125,7 @@ O app só captura o que você escolhe e confirma. Ninguém da sala consegue inic
 - **Redes restritivas.** Quando a rede bloqueia conexões diretas, os participantes podem aparecer na sala sem receber vídeo. Recomendamos **Direta (P2P)**.
 - **Servidor experimental.** Se o servidor cair, o app avisa e tenta se reconectar. As transmissões podem continuar por até dois minutos.
 - **Celular e perfil.** O vínculo por QR Code exige a Beta Android e um servidor compatível. Antes de confirmar, confira se os seis dígitos coincidem nos dois aparelhos. A opção **Assistida pelo PC** para repassar vídeo do Android ainda está em testes e pode apresentar instabilidade.
-- **Disponibilidade.** As Betas para Windows e Android têm interface em português. A versão Android ainda está em testes e recebe atualizações manuais por APK.
+- **Disponibilidade.** As Betas para Windows e Android têm interface em português. A versão Android ainda está em testes. Consulte **Preferências → Buscar atualização**. O Android pode pedir confirmação para instalar.
 
 ## Feedback
 
