@@ -1,12 +1,12 @@
 {
-  "version": "0.1.22",
-  "notes": "Atualização obrigatória • Das 7 Beta 0.1.22\n\n• 32 sons de piano com volume próprio, prévia e controle por evento, fora do áudio compartilhado.\n• A prévia evita o efeito espelho no monitor compartilhado.\n• As Preferências mostram atualizações adiadas.\n• Corrigimos a janela que reabria após expulsar alguém e trocar o PIN.\n• Novo nome no Windows, Das 7 Beta. Suas salas e preferências são mantidas.\n\nSe adiar, use Buscar atualização na bandeja do Windows antes de entrar em uma sala.",
+  "version": "0.1.23",
+  "notes": "Atualização obrigatória · Das 7 Beta 0.1.23\n\nA tela inicial separa entrar e criar salas. O Cinema ganhou transições suaves, miniaturas mais nítidas e reconexão por transmissão. O app ajuda a liberar RAM ao sair da sala e quando todas as janelas ficam ocultas. Corrigimos a reentrada por PIN e a remoção de salas excluídas. O vínculo por QR e a assistência pelo PC, ainda em testes, dependem de servidor compatível. Após atualizar, veja as novidades em Preferências.",
   "mandatory": true,
-  "pub_date": "2026-12-24T12:15:16.518Z",
+  "pub_date": "2026-12-26T20:07:30.911Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Sitr3n01/Das7/releases/download/v0.1.22-beta/Das7-0.1.22-Instalador-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb2FpRnB4Y3NFVHNEanc4TTNiVHFlM1BQVnBzTDMvbGNIL0pMcEtNQ3lTa0FRa0pNa1pkeEo4VHlZU3Y1WEEwQnNkMXhENWMxa25nNTJ5SmU4aDdiL09sWDBCVXhuemdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0Mzg1CWZpbGU6RGFzNy0wLjEuMjItSW5zdGFsYWRvci14NjQuZXhlCXZlcnNpb246MC4xLjIyCkVnVzFYd0JscmFCWEVIYUJJRXZHb01sUGJ2QWh0ajdHRGp3SEJ5MzdHditRSjNtcHYzSzZVanBZL0NYWEVYSk8vbDF1L0JMLzFVMVFQb0FBZzRHMENnPT0K"
+      "url": "https://github.com/Sitr3n01/Das7/releases/download/v0.1.23-beta/Das7-0.1.23-Instalador-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb2FpRnB4Y3NFVGpSeGd4YjUzblRmT0h3MHNBaUJZNUs0bnN1Y25mVmh1OUN3Z1d2eGpYOVRqNjRQK2t4K3Nlb1JEYmtVb3B5cHlQRjRzSzV6QnR5N3JPUjhhek5wSnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE1NDIyCWZpbGU6RGFzNy0wLjEuMjMtSW5zdGFsYWRvci14NjQuZXhlCXZlcnNpb246MC4xLjIzCmhJK2lQOWV2SVA5R2tzSHpQWEdzeDdDYnp3bTJXUTIrUFRLckEzV0hqRmswSUN3T2tuWkJ2eFh1NWlkd2d4bmwwbHlXSlg4QnVkQ1RDZ3hzQ2pBNUJnPT0K"
     }
   }
 }
