@@ -1,0 +1,71 @@
+name: Publicar Das 7 Beta para Android
+on:
+  push:
+    branches: [main]
+    paths: [packaging/release/android-beta/promotion.json]
+
+permissions: {}
+concurrency:
+  group: distribute-android-beta
+  cancel-in-progress: false
+
+jobs:
+  review:
+    name: Conferir descritor Android
+    if: >-
+      github.repository_id == '1508130541' && github.repository == 'Sitr3n01/Das7' &&
+      github.actor == 'Sitr3n01' && github.triggering_actor == 'Sitr3n01' &&
+      github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Ler apenas a distribuição no commit recebido
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch -q --depth=1 https://github.com/Sitr3n01/Das7.git "$GITHUB_SHA"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          for f in channel.py publish.py promotion.json; do
+            path="packaging/release/android-beta/$f"
+            test "$(git ls-tree "$GITHUB_SHA" -- "$path" | cut -d' ' -f1)" = 100644
+            git show "$GITHUB_SHA:$path" > "$f"
+          done
+      - name: Conferir versão, tamanho e política da atualização
+        run: python3 publish.py review
+
+  publish:
+    name: Publicar e verificar a Beta Android
+    needs: review
+    if: github.actor == 'Sitr3n01' && github.triggering_actor == 'Sitr3n01'
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - name: Ler o mesmo commit aprovado
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch -q --depth=1 https://github.com/Sitr3n01/Das7.git "$GITHUB_SHA"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          for f in channel.py publish.py promotion.json; do
+            path="packaging/release/android-beta/$f"
+            test "$(git ls-tree "$GITHUB_SHA" -- "$path" | cut -d' ' -f1)" = 100644
+            git show "$GITHUB_SHA:$path" > "$f"
+          done
+      - name: Conferir ferramentas do Android SDK
+        run: |
+          set -euo pipefail
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          if ! test -d "$tools"; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;36.0.0"
+          fi
+          test -x "$JAVA_HOME/bin/java"
+          test -f "$tools/lib/apksigner.jar"
+          test -x "$tools/aapt2"
+          test -x "$tools/zipalign"
+      - name: Conferir a assinatura, publicar e validar os downloads do Android
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 publish.py publish

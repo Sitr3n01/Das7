@@ -1,0 +1,16 @@
+{
+  "releaseId": 498843995,
+  "base": "dd6291540df29ca021c2d9b13248c7dd550060be",
+  "bodySha256": "4545ed34802427e4af41f57009a01236f372a752ee3207ecee45b0da99492ea2",
+  "manifest": {
+    "schema": 1,
+    "applicationId": "com.das7.lab.beta",
+    "versionCode": 17,
+    "versionName": "0.2.0-rc.2",
+    "url": "https://github.com/Sitr3n01/Das7/releases/download/android-v0.2.0-rc.2/Das7-Beta-Android-0.2.0-rc.2.apk",
+    "sha256": "51683c2b3f262ac81dac43005f9f5f6e10c16de1895020b4d83f32f757f10054",
+    "size": 51634194,
+    "notes": "• O Das 7 busca novas versões ao abrir e agenda novas buscas a cada seis horas.\n• O download automático usa apenas Wi-Fi sem franquia. Você pode desativá-lo em Preferências.\n• Veja o progresso, cancele o download ou adie uma atualização opcional por 24 horas.\n• Termine sua sessão antes de instalar. O app confere a versão, o arquivo e a assinatura antes da troca.\n• Consulte as notas desta versão em Preferências → Ver novidades.",
+    "mandatory": false
+  }
+}
